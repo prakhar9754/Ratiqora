@@ -532,7 +532,242 @@ Therefore, advertised capabilities should not be treated as independently demons
 2. AI Professor: [https://www.vakalat.school/ai](https://www.vakalat.school/ai)
 3. AI Moot Court: [https://www.vakalat.school/ai-moot](https://www.vakalat.school/ai-moot)
 4. Courses: [https://www.vakalat.school/courses](https://www.vakalat.school/courses)
-5. How to Learn: [https://www.vakalat.school/how-to-learn](https://www.vakalat.school/how-to-learn)
-6. About Vakalat.School: [https://www.vakalat.school/about](https://www.vakalat.school/about)
-7. Google Play application listing: [https://play.google.com/store/apps/details?id=com.imaganitations.vakalatschool](https://play.google.com/store/apps/details?id=com.imaganitations.vakalatschool)
 
+# 10. Deep-Dive Analysis: Shisho AI
+
+**Website:** [https://www.shisho.cloud/](https://www.shisho.cloud/)
+**Competitor category:** AI-powered legal education and legal drafting platform
+**Overlap with Ratiqora:** Moderate to high (adjacent competitor)
+
+## 10.1 Product Overview
+
+Shisho AI is a legal education and drafting platform designed for Indian law students, aspiring lawyers and practising advocates.
+
+Its main objective is to help users understand Indian law, learn practical legal procedures and improve legal documents through an AI-assisted legal mentor.
+
+Its main product components include:
+
+1. AI Drafting Assistant(helps you write legal documents.).
+2. Legal Library(find and study legal information).
+3. Structured Legal Courses(learn law step by step).
+4. Legal Process Map(visual step-by-step explanation of how a legal process works.).
+
+The platform focuses on both legal learning and practical legal drafting.
+
+**Finding:** Shisho is relevant to Ratiqora because it combines legal education, access to judgments and legal feedback. However, its main advertised workflow focuses more on drafting and practice than on evaluating a student's independent case reasoning.
+
+## 10.2 AI Drafting Assistant
+
+Shisho advertises two main drafting capabilities.
+
+### A. Ask Shisho
+
+Users describe their legal matter and request a first draft.
+
+The platform advertises support for different legal documents, including:
+
+- Plaint(A document filed by a person in court to start a civil case).
+- Written statement.
+- Legal notice.
+- Bail application(request made to the court).
+- Affidavit(written statement of facts that a person officially promises are true).
+- Writ petition(A request made to a High Court or Supreme Court to protect someone's legal or fundamental rights.).
+- Grounds of appeal(The reasons explaining why someone believes a lower court's decision was wrong and should be changed).
+- Other legal applications.
+
+### B. Review a Draft
+
+Users paste an existing legal document and receive clause-level comments(specific suggestions).
+
+The advertised review process includes:
+
+- Identifying missing legal requirements.
+- Highlighting problematic clauses.
+- Providing comments alongside the relevant document sections.
+- Referring to relevant Indian legal provisions and authorities.
+- Suggesting improvements to the document.
+
+For example, Its public demo shows comments about territorial jurisdiction under Article 226, interim relief(Temporary help or protection requested from the court while the main case is still going on.).
+
+**Finding:** Clause-level feedback and authority-linked comments already exist as advertised capabilities. Ratiqora cannot claim these features alone as unique.
+
+## 10.3 Legal Library
+
+Shisho advertises a legal research and learning library containing:
+
+- Supreme Court judgments.
+- High Court judgments.
+- Central and state Bare Acts(Laws passed by a particular **State Legislature** that apply within that state's jurisdiction).
+- Legal commentary(explanations, opinions, and interpretations written by legal experts to help people understand laws and their meaning.).
+- Landmark judgment collections(A collection of important court decisions that every law student or lawyer should know and study).
+- Plain-language explanations of legal judgments.
+
+The platform presents legal information in a format intended(**planned**) to make legal research and understanding easier for students and legal professionals.
+
+**Finding:** Access to legal judgments, statutory provisions(specific rules or sections written in a law) and simplified explanations is already available through existing platforms. A legal document collection or judgment summarisation feature alone would not differentiate Ratiqora.
+
+## 10.4 Structured Legal Courses
+
+Shisho advertises two major learning tracks.
+
+### A. Starter
+
+Focuses on foundational legal knowledge and understanding how to prepare an initial legal document.
+
+### B. Proficient
+
+Focuses on more advanced practical topics, including:
+
+- Interim relief(Temporary help).
+- Commercial drafting.
+- Litigation strategy(A plan made by a lawyer to handle a court case successfully).
+- Practical legal procedures(The actual steps followed while handling a legal matter or court case).
+
+The platform also advertises Legal English and Spoken English learning.
+
+An important aspect of its course design is that modules are **designed  to end with a practical legal filing or document rather than only a multiple-choice quiz.**
+
+**Finding:** Structured legal courses and practical legal exercises already exist in the market. Ratiqora should not differentiate itself simply by providing legal lessons and exercises.
+
+## 10.5 Legal Process Map
+
+Shisho presents a stage-by-stage map of the legal process.
+
+Its publicly displayed stages include:
+
+1. Advocate(lawyer who represents someone in court) and forum(The court or legal authority where the case is presented).
+2. State and jurisdiction(legal power of a particular court to hear and decide a case.).
+3. Drafting(Preparing legal documents by writing the facts, arguments, and requests in a proper legal format).
+4. Interlocutory applications(Requests made to the court for temporary help while the main case is still going on).
+5. Pleadings(Written documents in which both sides explain their claims and responses).
+6. Trial(process in which both sides present their evidence, witnesses, and arguments before the court.).
+7. Citations(References to previous court judgments).
+
+This map helps users understand how different stages of legal practice connect with the relevant procedures and legal documents.
+
+**Finding:** Guided legal workflows and procedural learning are existing product capabilities. However, this is different from evaluating whether a student can independently identify legal issues and construct a sound argument from an unfamiliar judgment.
+
+## 10.6 Independent Hands-On Review Findings
+
+An independent review by ScruTool(tool that reviews AI and SaaS tools using hands-on testing) describes hands-on testing of Shisho's free tier.
+
+The review reports the following observations:
+
+- The free-tier drafting assistant displayed demo mode, with no live AI model connected.
+- When asked to draft an **in advance** bail application, it returned a generic civil plaint skeleton(template used to prepare a civil case document) instead of a document based on the supplied facts.
+- The document-review feature returned predefined comments associated with particular legal phrases.
+- A **Meaningless text** still **activated** a formal missing-verification comment.
+- The reviewer concluded that the tested free-tier review feature was not genuinely analysing the complete document.
+
+These observations raise questions about the difference between displaying legal comments and genuinely analysing the contents of a legal document.
+
+**Important limitation:** These findings relate to the independent reviewer's testing of the free tier. They do not establish how the paid plans perform, and they do not prove that every Shisho feature is unreliable.
+
+We have not personally tested Shisho.
+
+**Finding:** Product functionality should be evaluated through actual inputs and outputs rather than inferred from marketing descriptions or interface demonstrations.
+
+## 10.7 Ratiqora Feature Overlap
+
+| Proposed feature                                | Shisho overlap                                                               |
+| ----------------------------------------------- | ---------------------------------------------------------------------------- |
+| AI legal tutoring                               | Partial                                                                      |
+| Structured legal courses                        | High                                                                         |
+| Constitutional Law learning                     | Legal library includes constitutional material; course depth not established |
+| Judgment explanations                           | High                                                                         |
+| Practical legal exercises                       | High                                                                         |
+| Legal document feedback                         | High                                                                         |
+| Clause-level comments                           | High                                                                         |
+| Source-linked legal feedback                    | Advertised                                                                   |
+| Student case-reasoning diagnosis                | Not established                                                              |
+| Student argument and counterargument evaluation | Not established                                                              |
+| Retrieval relevance evaluation                  | Not established                                                              |
+| Judgment-passage support evaluation             | Not established                                                              |
+| Appropriate abstention evaluation               | Not established                                                              |
+| Unfamiliar-case transfer evaluation             | Not established                                                              |
+
+"Not established" means the capability has not been verified through the public information reviewed. It does not mean Shisho lacks the capability.
+
+## 10.8 Research Implications for Ratiqora
+
+The investigation shows that Ratiqora should not attempt to differentiate itself merely through:
+
+- Legal judgment libraries.
+- Plain-language judgment explanations.
+- Structured legal courses.
+- Practical legal exercises.
+- AI drafting assistance.
+- Clause-level feedback.
+- Legal authority references.
+
+These capabilities already appear in Shisho's advertised product offering.
+
+However, the investigation highlights an important distinction:
+
+**Displaying a legal comment is not the same as correctly understanding the user's document and supporting that comment with relevant legal evidence.**
+
+This leads to several research questions.
+
+### Research Question A — Evidence-Supported Feedback
+
+Can an AI system provide feedback on a student's legal reasoning where each important legal claim is supported by the correct judgment passage?
+
+### Research Question B — Contextual(Understanding the full situation) Understanding
+
+Can we evaluate whether an AI system understands the complete context of a student's answer instead of responding to isolated keywords or phrases?
+
+### Research Question C — Reasoning-Error Diagnosis
+
+Can the system correctly identify errors such as missed issues, incorrect application of legal rules, unsupported assertions and ignored counterarguments?
+
+### Research Question D — Retrieval Relevance
+
+Can a RAG pipeline consistently retrieve the most relevant Constitutional Law judgment passages for a particular legal issue?
+
+### Research Question E — Unfamiliar-Case Transfer
+
+Can students improve their independent case-analysis ability after receiving source-grounded feedback?
+
+These are potential research directions, not confirmed market gaps.
+
+## 10.9 Preliminary Conclusion
+
+Shisho AI is an adjacent competitor with meaningful feature overlap.
+
+Its legal library, structured courses, practical exercises and clause-level document feedback overlap with parts of Ratiqora's original proposal.
+
+However, its primary advertised focus is legal drafting and practical legal workflow rather than the structured evaluation of a student's independent legal reasoning.
+
+The independent free-tier review also highlights why actual system behaviour must be tested instead of assuming that a feature works as advertised.
+
+Ratiqora should therefore continue investigating a narrower research direction:
+
+A source-grounded Constitutional Law reasoning trainer that evaluates student answers, identifies specific reasoning errors, supports feedback with relevant judgment passages and measures improvement on unfamiliar cases.
+
+This direction remains a hypothesis and requires comparison with existing legal AI benchmarks, dataset analysis, expert validation and experimental evaluation.
+
+## 10.10 Investigation Limitations
+
+This investigation is based on Shisho's publicly available website and an independent reviewer's reported hands-on testing.
+
+The following activities have not been completed:
+
+- Personal hands-on testing of Shisho.
+- Testing of the paid drafting assistant.
+- Independent evaluation of the paid document-review feature.
+- Technical inspection of its retrieval or AI architecture.
+- Independent verification of judgment-passage citations.
+- Evaluation of its ability to diagnose student reasoning errors.
+- Measurement of student learning outcomes.
+
+Therefore, the advertised capabilities and independent free-tier observations should not be treated as a complete technical audit of Shisho.
+
+## 10.11 Sources
+
+1. Official Shisho AI website: [https://www.shisho.cloud/](https://www.shisho.cloud/)
+2. Independent hands-on review by ScruTool: [https://www.scrutool.com/review/shisho-ai/](https://www.scrutool.com/review/shisho-ai/)
+
+We have investigated:
+1. Tark — AI legal tutoring and reasoning diagnosis.
+2. Vakalat.School — AI legal education, moot court and assessment.
+3. Shisho — legal education, drafting and document feedback.
