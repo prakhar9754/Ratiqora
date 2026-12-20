@@ -129,3 +129,137 @@ However, it does not directly provide a method for checking students' legal reas
 - Whether they consider the opposite side's arguments.
 
 **Limitation:** We checked only a small part of the complete LegalFaith dataset. Only 20 records have final checking results in this file.&#x20;
+
+# LegalFaith Dataset – Combined Analysis
+
+## 1. Overview
+
+We analysed two CSV files from the LegalFaith dataset:
+
+1. `faithfulness_annotation_labeled_batch30.csv`
+2. `qa_judgment_master_resolved.csv`
+
+Both files provide different types of information that can help us understand legal AI systems.
+
+## 2. Analysis of First CSV
+
+**File:** `faithfulness_annotation_labeled_batch30.csv`
+
+- Contains 215 records and 22 columns.
+- Contains AI-generated legal answers and retrieved evidence.
+- Only 20 records have final human evaluation labels.
+- 9 answers are Fully Supported (FS).
+- 8 answers are Partially Supported (PS).
+- 2 answers are Contradicted (CON).
+- 1 answer is Unsupported (UNS).
+- The AI avoided answering in 61 records.
+
+**Main finding:** This file helps us understand how AI-generated legal answers are checked against legal evidence.
+
+## 3. Analysis of Second CSV
+
+**File:** `qa_judgment_master_resolved.csv`
+
+- Contains 10,002 records and 25 columns.
+- Contains 9,664 unique legal questions.
+- Contains 1,211 unique court cases.
+- Some court cases have multiple legal questions.
+- Uses three judgment matching methods.
+- The `date_block_fuzzy` method was used for 8,389 records.
+- Some records have missing judgment references and PDF paths.
+
+**Main finding:** This file helps us understand how legal questions and answers can be connected to court judgments.
+
+## 4. How LegalFaith Can Help Ratiqora
+
+LegalFaith can help us in four areas:
+
+1. **AI answer evaluation:** Check whether AI-generated answers are supported by legal evidence.
+2. **Citation checking:** Check whether legal sources support the AI's answers.
+3. **Abstention:** Understand when the AI should avoid answering because reliable evidence is unavailable.
+4. **Judgment retrieval:** Understand how legal questions can be connected to relevant court judgments.
+
+## 5. Limitations for Ratiqora
+
+LegalFaith does not directly provide:
+
+- Student legal reasoning evaluation.
+- Issue-spotting evaluation.
+- Argument and counterargument evaluation.
+- Student reasoning mistake categories.
+- Measurement of student learning improvement.
+
+It also has incomplete judgment references in some records and only 20 final human-labelled records in the first CSV.
+
+## 6. Research Gap Identified
+
+LegalFaith focuses on checking AI-generated legal answers and connecting legal questions with court judgments.
+
+Ratiqora focuses on a different learning task: checking how students analyse legal cases.
+
+Our proposed direction is to evaluate:
+
+- Whether students identify the correct legal issues.
+- Whether students select important facts.
+- Whether students construct strong arguments and counterarguments.
+- Whether their reasoning is supported by legal sources.
+- Whether their legal reasoning improves on unfamiliar cases.
+
+**Important:** These are proposed research directions. We still need to compare them with existing research before claiming that they are unique.
+
+## 7. Final Conclusion
+
+LegalFaith is useful as a reference for developing Ratiqora's legal RAG system and evidence-based evaluation methods.
+
+However, it does not directly solve Ratiqora's main problem: evaluating and improving students' legal reasoning.
+
+Therefore, Ratiqora will need its own reasoning exercises, evaluation rubrics and student improvement measurements.
+
+# Research Gap Validation – Initial Findings
+
+## 1. Existing Research Findings
+
+Our initial research found that several Ratiqora features have already been studied.
+
+- AI performance in Indian legal education has been compared with law students.
+- AI-based issue spotting and legal argument analysis have been researched.
+- Legal reasoning benchmarks already exist.
+- Rubric-based legal assessment is an established approach.
+- AI-based legal question answering and RAG systems have been developed for Indian law.
+- Student legal reasoning improvement has also been studied through assessment methods.
+
+## 2. Important Research References
+
+1. **ChatGPT Goes to (National) Law School:** Studies AI performance compared with Indian law students .*What happens when ChatGPT is treated like a law student and tested on legal knowledge*
+2. **Using Generative AI to Identify Arguments in Judges' Reasons:** Studies AI-based legal argument identification.this kind of research can help us understanding how researchers evaluate AI systems on legal knowledge and reasoning
+3. **LEXam(**_Benchmarking Legal Reasoning on 340 Law Exams_**):&#x20;**&#x49;t tests how well AI models can solve law examination questions .It tests how well AI understands and reasons about law.
+4. **Are LLMs Court-Ready?:** Evaluates AI on Indian legal examinations and long-form answers.
+5. **AILQA(Artificial Intelligence for Indian Legal Question Answering):** Studies AI legal question answering using Indian legal information and RAG.It is a research project and AI-based legal question-answering system designed for the Indian legal system.
+
+## 3. Features That Are Not New by Themselves
+
+The following cannot independently be claimed as Ratiqora's unique contribution:
+
+- AI legal tutoring.
+- Issue spotting.
+- Legal argument evaluation.
+- Legal RAG and citation checking.
+- Student improvement measurement.
+
+## 4. Proposed Research Direction
+
+Ratiqora will investigate a narrower problem:
+
+**Can an AI system evaluate specific reasoning mistakes made by law students during Indian Constitutional Law case analysis and provide feedback supported by actual judgment passages?**
+
+A second research question is:
+
+**Can this feedback help students improve their reasoning when analysing unfamiliar Constitutional Law cases?**
+
+## 5. Current Research Status
+
+These are preliminary findings based on the research reviewed so far.
+
+The proposed research gap is not yet confirmed. More focused research is required on student reasoning evaluation, feedback accuracy and improvement measurement in Indian Constitutional Law.
+
+**Conclusion:** Ratiqora should focus on reliable, judgment-supported evaluation of student reasoning rather than building another general legal chatbot.
