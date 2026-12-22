@@ -263,3 +263,20 @@ These are preliminary findings based on the research reviewed so far.
 The proposed research gap is not yet confirmed. More focused research is required on student reasoning evaluation, feedback accuracy and improvement measurement in Indian Constitutional Law.
 
 **Conclusion:** Ratiqora should focus on reliable, judgment-supported evaluation of student reasoning rather than building another general legal chatbot.
+
+
+## 6. Focused Research Comparison
+
+The purpose of this comparison is to understand how existing research evaluates legal reasoning and whether it addresses the specific learning needs targeted by Ratiqora.
+
+For each research paper, we will investigate:
+
+1. Whether it evaluates student-written legal reasoning.
+2. Whether it checks issue identification and fact relevance.
+3. Whether it identifies specific reasoning mistakes.
+4. Whether it provides feedback to students.
+5. Whether feedback is supported by actual legal judgment passages.
+6. Whether it measures improvement on unfamiliar cases.
+7. Whether it focuses on Indian Constitutional Law.
+
+The findings will help us identify which parts of Ratiqora are already addressed and which areas need further investigation.
