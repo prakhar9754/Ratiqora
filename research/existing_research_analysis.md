@@ -280,3 +280,140 @@ For each research paper, we will investigate:
 7. Whether it focuses on Indian Constitutional Law.
 
 The findings will help us identify which parts of Ratiqora are already addressed and which areas need further investigation.
+
+Research Paper: Using Generative AI to Identify Arguments in Judges' Reasons: Accuracy and Benefits for Students
+
+Authors: Paul Burgess, Iwan Williams, Lizhen Qu and Weiqing Wang
+Published in: Law, Technology and Humans, Volume 6(3), 2024.
+
+1. Purpose of the Research
+
+The researchers wanted to find out:
+
+Can AI correctly identify and explain legal arguments from court judgments?
+
+Can AI-generated legal arguments help law students with their studies?
+
+2. Methodology
+
+Researchers selected five High Court of Australia judgments.
+
+A lawyer and a philosopher prepared reference answers and a 20-mark evaluation rubric.
+
+They tested four AI models: ChatGPT 4, ChatGPT 4o, Claude 3.0 and Claude 3.5.
+
+Each model received the same prompt and judgment.
+
+Researchers evaluated the first response from each model without further prompts.
+
+Two experts independently marked the AI answers using the rubric.
+
+3. Key Results
+
+The average marks showed significant differences between the AI models:
+
+AI model
+
+Average marks out of 20
+
+Claude 3.5
+
+16.2
+
+Claude 3.0
+
+10.6
+
+ChatGPT 4
+
+8.2
+
+ChatGPT 4o
+
+8.0
+
+Important findings:
+
+Claude 3.5 performed the best.
+
+ChatGPT models performed considerably worse.
+
+AI models struggled most with providing correct paragraph references.
+
+Some models failed to follow the required logical argument structure.
+
+AI sometimes provided incorrect answers confidently.
+
+4. Benefits and Risks for Law Students
+
+Possible benefits:
+
+AI can help students understand legal arguments.
+
+Students can compare AI-generated answers with their own answers.
+
+AI can support learning when students critically examine its responses.
+
+Possible risks:
+
+Students may depend too much on AI.
+
+They may stop practising legal argument identification themselves.
+
+They may accept incorrect AI answers without checking them.
+
+5. Limitations of the Research
+
+The study used only five court judgments.
+
+Only two experts evaluated the AI answers.
+
+The experts sometimes gave different marks to the same answer.
+
+The study used Australian court judgments, not Indian Constitutional Law judgments.
+
+It evaluated AI's ability to identify judges' arguments, not its ability to evaluate students' legal reasoning.
+
+It did not directly measure whether students improved their legal reasoning after using AI.
+
+6. Main Conclusion
+
+The researchers concluded that AI can identify and extract legal arguments, but its accuracy varies significantly between models.
+
+AI can support legal education, but students must critically examine its answers and continue developing their own legal reasoning skills.
+
+7. Relevance to Ratiqora
+
+This research provides useful insights for Ratiqora:
+
+AI-generated legal reasoning needs proper evaluation.
+
+Answers should be checked against actual court judgments.
+
+Correct paragraph references are important for verifying legal arguments.
+
+A structured evaluation rubric can help identify specific mistakes.
+
+AI should help students improve their reasoning instead of replacing their own thinking.
+
+8. Research Gap: What This Paper Does Not Address
+
+This paper focuses on whether AI can identify and reconstruct arguments made by judges.
+
+However, it does not investigate whether AI can:
+
+Evaluate the specific reasoning mistakes made by law students.
+
+Explain why a student's legal argument is incorrect.
+
+Provide feedback supported by relevant passages from court judgments.
+
+Measure improvement in students' reasoning when they analyse unfamiliar cases.
+
+These are different research questions from the ones investigated in this paper.
+
+Proposed direction for Ratiqora:
+
+Investigate whether an AI system can evaluate specific reasoning mistakes made by students during Indian Constitutional Law case analysis and provide feedback supported by actual judgment passages.
+
+This paper supports the importance of reliable AI evaluation in legal education, but it does not by itself prove that this proposed research gap is unique or unexplored.
